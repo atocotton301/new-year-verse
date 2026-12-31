@@ -1,0 +1,118 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#061638">
+  <title>말씀으로 여는 새해 · 2027 송구영신예배</title>
+  <meta name="description" content="송구영신예배를 드리며 새해에 마음에 새길 성경 말씀 한 구절을 받아 보세요.">
+  <meta property="og:title" content="말씀으로 여는 새해 · 2027 송구영신예배">
+  <meta property="og:description" content="주님, 새해에도 주의 말씀으로 제 걸음을 인도하소서.">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="ko_KR">
+  <meta property="og:url" content="https://atocotton301.github.io/new-year-verse/">
+  <meta property="og:image" content="https://atocotton301.github.io/new-year-verse/assets/preview.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <link rel="canonical" href="https://atocotton301.github.io/new-year-verse/">
+  <link rel="icon" href="./assets/mark.svg" type="image/svg+xml">
+  <link rel="preload" href="./assets/gowun-bold.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="./style.css">
+  <script type="module" src="./app.js"></script>
+</head>
+<body>
+  <svg class="symbols" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
+    <symbol id="book" viewBox="0 0 24 24">
+      <path d="M12 6C9.8 4.3 5 3.4 2 4.4v15c3-1 7.8-.1 10 1.6 2.2-1.7 7-2.6 10-1.6v-15C19 3.4 14.2 4.3 12 6Zm0 0v15"/>
+    </symbol>
+    <symbol id="qr" viewBox="0 0 24 24">
+      <rect x="3" y="3" width="7" height="7" rx="1"/><rect x="14" y="3" width="7" height="7" rx="1"/><rect x="3" y="14" width="7" height="7" rx="1"/>
+      <path d="M14 14h2v2h-2zM20 14h1v2M14 20v1h2m5-2v2h-2M6.5 6.5h.01m10.99 0h.01M6.5 17.5h.01"/>
+    </symbol>
+    <symbol id="share" viewBox="0 0 24 24">
+      <circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><path d="m8.6 10.5 6.8-4m-6.8 7 6.8 4"/>
+    </symbol>
+    <symbol id="download" viewBox="0 0 24 24">
+      <path d="M12 3v12m-5-5 5 5 5-5M3 16v3a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2v-3"/>
+    </symbol>
+    <symbol id="close" viewBox="0 0 24 24"><path d="m6 6 12 12M18 6 6 18"/></symbol>
+  </svg>
+  <div class="scene" aria-hidden="true">
+    <div class="stars"></div>
+  </div>
+  <header>
+    <a class="brand" href="./" aria-label="송구영신예배 첫 화면">
+      <svg width="38" height="38" viewBox="0 0 44 44" fill="none" aria-hidden="true">
+        <path d="M20.6 2.6h2.8l-.25 6.05 6.4-.2v2.8l-6.4-.23.25 14.8h-2.8l.25-14.8-6.4.23v-2.8l6.4.2z" fill="currentColor"/>
+        <g stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round">
+          <path d="M21.9 34C17.4 29.7 11.5 27.7 5 27.8V16.9c5 .35 9.5 2.1 12 4.55M22.1 34C26.6 29.7 32.5 27.7 39 27.8V16.9c-5 .35-9.5 2.1-12 4.55"/>
+          <path d="M1.7 22.5v9.7c7.5-.35 15.1 2.2 20.3 5.55 5.2-3.35 12.8-5.9 20.3-5.55v-9.7"/>
+        </g>
+      </svg>
+      송구영신예배
+    </a>
+    <button class="join" aria-haspopup="dialog" aria-label="접속 QR 코드와 링크 보기">
+      <svg class="icon" aria-hidden="true"><use href="#qr"/></svg>QR 코드
+    </button>
+  </header>
+  <main>
+    <section id="welcome" aria-labelledby="title">
+      <div class="eyebrow" aria-label="2027년"><span>2027</span></div>
+      <h1 id="title">말씀으로 여는 새해</h1>
+      <p class="prayer">주님, 새해에도 주의 말씀으로 <br>제 걸음을 인도하소서.</p>
+      <div class="bible" aria-hidden="true">
+        <img id="illustration" src="assets/bible.webp" width="1100" height="500" alt="" fetchpriority="high">
+      </div>
+      <button id="receive" class="primary" disabled>
+        <svg class="icon" aria-hidden="true"><use href="#book"/></svg>
+        <span>새해 말씀 받기</span>
+      </button>
+      <noscript>말씀을 보려면 브라우저의 자바스크립트를 켜 주세요.</noscript>
+    </section>
+    <section id="reading" aria-labelledby="reading-title" hidden>
+      <h2 id="reading-title" class="eyebrow" tabindex="-1"><span>2027 새해 말씀</span></h2>
+      <blockquote id="verse"></blockquote>
+      <a id="source" rel="noopener noreferrer" target="_blank">
+        <span></span>
+        <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M13 4h7v7M20 4 10 14m0-9H5a2 2 0 0 0-2 2v12a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-5"/></svg>
+      </a>
+      <img class="small-bible" src="assets/bible.webp" width="1100" height="500" alt="">
+      <div class="actions">
+        <button id="save" class="primary">
+          <svg class="icon" aria-hidden="true"><use href="#download"/></svg>이미지 저장
+        </button>
+        <button id="share-verse" class="secondary">
+          <svg class="icon" aria-hidden="true"><use href="#share"/></svg>말씀 공유
+        </button>
+      </div>
+      <p class="credit">성경전서 개역한글판 © 대한성서공회 1961</p>
+      <p id="temporary" hidden>이 브라우저는 말씀을 기억할 수 없어요. 이미지로 저장해 주세요.</p>
+    </section>
+  </main>
+  <dialog id="invite" aria-labelledby="invite-heading">
+    <button class="close" aria-label="닫기"><svg class="icon" aria-hidden="true"><use href="#close"/></svg></button>
+    <h2 id="invite-heading">말씀으로 여는 새해</h2>
+    <p>휴대폰 카메라로 QR 코드를 비춰 주세요.</p>
+    <img class="code" src="assets/join.png" alt="새해 말씀 페이지 접속용 QR 코드" width="1230" height="1230">
+    <button id="link" class="primary">
+      <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M10 13a5 5 0 0 0 7.5.5l3-3a5 5 0 0 0-7-7L12 5m2 6a5 5 0 0 0-7.5-.5l-3 3a5 5 0 0 0 7 7L12 19"/></svg>
+      <span>접속 링크 복사</span>
+    </button>
+    <input hidden readonly aria-label="접속 링크">
+  </dialog>
+  <dialog id="image-dialog" aria-labelledby="save-heading">
+    <button class="close" aria-label="닫기"><svg class="icon" aria-hidden="true"><use href="#close"/></svg></button>
+    <h2 id="save-heading">말씀 이미지</h2>
+    <p>아래 이미지를 길게 눌러 사진에 저장하세요.</p>
+    <img alt="새해 말씀과 성경 장절이 담긴 이미지">
+    <a class="primary"><svg class="icon" aria-hidden="true"><use href="#download"/></svg>파일 다운로드</a>
+  </dialog>
+  <dialog id="copy-dialog" aria-labelledby="copy-heading">
+    <button class="close" aria-label="닫기"><svg class="icon" aria-hidden="true"><use href="#close"/></svg></button>
+    <h2 id="copy-heading">말씀 공유</h2>
+    <p>아래 말씀을 복사해서 나누세요.</p>
+    <textarea readonly aria-label="공유할 말씀" rows="7"></textarea>
+  </dialog>
+  <div id="toast" role="status"></div>
+</body>
+</html>
